@@ -230,7 +230,7 @@ class window(tk.Tk):
 
 
 class singleInt(ttk.LabelFrame):
-    def __init__(self, parent, window): #treba poskusat relief : sunken flat raised groove
+    def __init__(self, parent, window):
         super().__init__(parent, borderwidth=2, labelanchor="n",  padding=3, relief="solid", text="Integrál")
         self.columnconfigure(0, weight=1)
         self.window = window
@@ -284,7 +284,7 @@ class singleInt(ttk.LabelFrame):
 
 
 class doubleInt(ttk.LabelFrame):
-    def __init__(self, parent, window): #treba poskusat relief : sunken flat raised groove
+    def __init__(self, parent, window):
         super().__init__(parent, borderwidth=2, labelanchor="n",  padding=3, relief="solid", text="Dvojný Integrál")
         self.columnconfigure(0, weight=1)
 
